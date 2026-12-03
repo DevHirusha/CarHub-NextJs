@@ -1,14 +1,9 @@
-
 "use client";
 
 import Link from "next/link";
 import { useState } from "react";
 import CustomButton from "./CustomButton";
-import {
-  FaCar,
-  FaBars,
-  FaXmark,
-} from "react-icons/fa6";
+import { FaCar, FaBars, FaXmark } from "react-icons/fa6";
 
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -17,7 +12,7 @@ const Navbar = () => {
 
   const navLinks = [
     { name: "Home", href: "/" },
-    { name: "Explore Cars", href: "/#cars" },
+    { name: "Explore Cars", href: "/explore" },
     { name: "About Us", href: "/#about" },
     { name: "Contact", href: "/#contact" },
   ];
@@ -25,7 +20,6 @@ const Navbar = () => {
   return (
     <header className="absolute top-0 left-0 z-50 w-full bg-gray-900 shadow-lg">
       <nav className="relative max-w-[1440px] h-[76px] mx-auto flex justify-between items-center px-5 sm:px-10 lg:px-16">
-
         {/* Brand */}
         <Link
           href="/"
@@ -96,7 +90,6 @@ const Navbar = () => {
         }`}
       >
         <div className="flex flex-col px-6 py-5 gap-5">
-
           {/* Mobile Links */}
           {navLinks.map((link) => (
             <Link
@@ -125,7 +118,6 @@ const Navbar = () => {
               />
             </div>
           </div>
-
         </div>
       </div>
     </header>
