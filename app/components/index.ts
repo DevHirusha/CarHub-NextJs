@@ -5,7 +5,6 @@ import Footer from "./Footer";
 import SearchBar from "./SearchBar";
 import SearchManufacturer from "./SearchManufacturer";
 import CarCard from "./CarCard";
-import ShowMore from "./ShowMore";
 import CarDetails from "./CarDetails";
 import FilterDropdown from "./FilterDropdown";
 
@@ -17,7 +16,6 @@ export {
   SearchBar,
   SearchManufacturer,
   CarCard,
-  ShowMore,
   CarDetails,
   FilterDropdown,
 };
