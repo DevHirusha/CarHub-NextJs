@@ -20,9 +20,20 @@ const Hero = () => {
 
   return (
     <section className="hero" aria-labelledby="hero-heading">
-      {/* Background Decorations */}
-      <div className="hero__bg-shape-1" />
-      <div className="hero__bg-shape-2" />
+      {/* Background Image */}
+      <div className="hero__background">
+        <Image
+          src="/wallpaper.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="hero__background-image"
+        />
+      </div>
+
+      {/* Background Overlay */}
+      <div className="hero__overlay" />
 
       {/* Main Hero */}
       <div className="hero__container">
@@ -111,54 +122,6 @@ const Hero = () => {
             sizes="(max-width: 768px) 100vw, 60vw"
             className="hero__image"
           />
-        </div>
-      </div>
-
-      {/* Search Bar */}
-      <div className="hero__search-bar-container" id="discover">
-        <div className="search-bar">
-          {/* Location */}
-          <div className="search-bar__input-group">
-            <FaLocationDot className="search-bar__icon" />
-
-            <div className="search-bar__text">
-              <label className="search-bar__label">Pick-up Location</label>
-
-              <input
-                type="text"
-                placeholder="Enter your location"
-                className="search-bar__value"
-              />
-            </div>
-          </div>
-
-          {/* Pickup Date */}
-          <div className="search-bar__input-group">
-            <FaCalendarDays className="search-bar__icon" />
-
-            <div className="search-bar__text">
-              <label className="search-bar__label">Pick-up Date</label>
-
-              <input type="date" className="search-bar__value" />
-            </div>
-          </div>
-
-          {/* Return Date */}
-          <div className="search-bar__input-group">
-            <FaCalendarDays className="search-bar__icon" />
-
-            <div className="search-bar__text">
-              <label className="search-bar__label">Return Date</label>
-
-              <input type="date" className="search-bar__value" />
-            </div>
-          </div>
-
-          {/* Search Button */}
-          <button className="search-btn" onClick={handleScroll}>
-            <FaMagnifyingGlass />
-            Search Cars
-          </button>
         </div>
       </div>
     </section>
