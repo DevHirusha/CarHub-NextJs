@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import Image from "next/image";
 import type { CarProps } from "@/types";
-import { calculateCarRent } from "@/utils";
+import { calculateCarRent, getCarImage } from "@/utils";
 import { FaXmark, FaCar, FaGear, FaRoad, FaGasPump } from "react-icons/fa6";
 
 interface CarDetailsProps {
@@ -132,7 +132,7 @@ const CarDetails = ({ car, isOpen, onClose }: CarDetailsProps) => {
               <div className="relative mt-6 overflow-hidden rounded-2xl bg-gradient-to-b from-white to-slate-100 p-1 shadow-[0_24px_48px_-16px_rgba(0,0,0,0.55)] ring-1 ring-white/20">
                 <div className="relative h-44 w-full sm:h-56">
                   <Image
-                    src="/hero.png"
+                    src={getCarImage(make)}
                     alt={`${make} ${model}`}
                     fill
                     sizes="(max-width: 640px) 100vw, 704px"
