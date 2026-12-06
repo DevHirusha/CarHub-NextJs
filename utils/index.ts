@@ -940,3 +940,21 @@ export const calculateCarRent = (
 
   return (basePricePerDay + mileageRate + ageRate).toFixed(0);
 };
+
+// Get car image based on manufacturer
+export const getCarImage = (make: string): string => {
+  const brandImages: Record<string, string> = {
+    toyota: "/cars/Toyota.png",
+    honda: "/cars/Honda.png",
+    bmw: "/cars/BMW.png",
+    "mercedes-benz": "/cars/Mercedes-Benz.png",
+    audi: "/cars/Audi.png",
+    nissan: "/cars/Nissan.png",
+    ford: "/cars/Ford.png",
+    volvo: "/cars/Volvo.png",
+  };
+
+  const brand = make.toLowerCase().trim();
+
+  return brandImages[brand] || "/cars/default-car.png";
+};
