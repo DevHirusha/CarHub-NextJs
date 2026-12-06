@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { CarProps } from "@/types";
-import { calculateCarRent } from "@/utils";
+import { calculateCarRent, getCarImage } from "@/utils";
 import { FaCar, FaRoad, FaGasPump, FaArrowRight } from "react-icons/fa";
 import { useState } from "react";
 import CarDetails from "./CarDetails";
@@ -45,13 +45,13 @@ const CarCard = ({ car }: CarCardProps) => {
         </p>
 
         {/* Car Image */}
-        <div className="relative my-3 h-40 w-full">
+        <div className="relative my-4 h-48 w-full overflow-hidden rounded-xl bg-gradient-to-br from-gray-100 via-white to-gray-200">
           <Image
-            src="/hero.png"
+            src={getCarImage(make)}
             alt={`${make} ${model}`}
             fill
             sizes="(max-width: 768px) 100vw, 33vw"
-            className="object-contain"
+            className="object-contain p-3 transition-transform duration-500 hover:scale-110"
           />
         </div>
 
@@ -79,7 +79,6 @@ const CarCard = ({ car }: CarCardProps) => {
           </div>
         </div>
 
-       
         {/* View Button */}
         <div className="mt-auto flex w-full justify-end pt-4">
           <button
