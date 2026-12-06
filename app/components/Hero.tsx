@@ -20,16 +20,20 @@ const Hero = () => {
 
   return (
     <section className="hero" aria-labelledby="hero-heading">
-      {/* Background Image */}
-      <div className="hero__background">
-        <Image
-          src="/wallpaper.jpg"
-          alt=""
-          fill
-          priority
-          sizes="100vw"
-          className="hero__background-image"
-        />
+      {/* Background Video */}
+      <div className="absolute inset-0 -z-10 overflow-hidden">
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          className="h-full w-full object-cover"
+        >
+          <source src="/videos/Hero_Video.mp4" type="video/mp4" />
+        </video>
+
+        <div className="absolute inset-0 bg-black/50" />
       </div>
 
       {/* Background Overlay */}
@@ -108,20 +112,6 @@ const Hero = () => {
               <span>Support</span>
             </div>
           </div>
-        </div>
-
-        {/* Right Side Car Image */}
-        <div className="hero__image-container">
-          <div className="hero__image-glow" />
-
-          <Image
-            src="/hero.png"
-            alt="Premium sports car available for rent"
-            fill
-            priority
-            sizes="(max-width: 768px) 100vw, 60vw"
-            className="hero__image"
-          />
         </div>
       </div>
     </section>
