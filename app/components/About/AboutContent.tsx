@@ -9,19 +9,19 @@ const AboutContent = () => {
             Who We Are
           </p>
 
-          <h2 className="text-3xl md:text-5xl font-extrabold text-gray-900 mt-4 leading-tight">
+          <h2 className="text-3xl md:text-5xl font-extrabold text-gray-200 mt-4 leading-tight">
             Making Every Journey
             <span className="text-green-600"> Special.</span>
           </h2>
 
-          <p className="mt-6 text-gray-600 leading-8">
+          <p className="mt-6 text-gray-400 leading-8">
             HIRU Car Rental is designed to make finding and renting your perfect
             vehicle easier than ever. Whether you are planning a family trip, a
             business journey, or a weekend adventure, we help you find a vehicle
             that matches your needs.
           </p>
 
-          <p className="mt-4 text-gray-600 leading-8">
+          <p className="mt-4 text-gray-400 leading-8">
             Our goal is to provide a smooth and convenient car rental experience
             through a simple booking process and a diverse selection of
             vehicles.
@@ -48,15 +48,15 @@ const AboutContent = () => {
           ].map((item, index) => (
             <div
               key={index}
-              className={`about-feature-card p-7 rounded-3xl bg-[#ffffff]  hover:shadow-lg transition-all ${
+              className={`about-feature-card p-7 rounded-3xl  transition-all ${
                 index === 2 ? "col-span-2" : ""
               }`}
             >
               <div className="about-feature-icon text-green-600 text-3xl mb-5">
                 {item.icon}
               </div>
-              <h3 className="font-bold text-gray-900 text-lg">{item.title}</h3>
-              <p className="text-gray-500 mt-2 text-sm leading-6">
+              <h3 className="font-bold text-gray-200 text-lg">{item.title}</h3>
+              <p className="text-gray-400 mt-2 text-sm leading-6">
                 {item.description}
               </p>
             </div>

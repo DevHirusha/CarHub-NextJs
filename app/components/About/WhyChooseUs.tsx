@@ -55,11 +55,11 @@ const WhyChooseUs = () => {
             Why HIRU
           </p>
 
-          <h2 className="text-3xl md:text-5xl font-extrabold text-gray-900 mt-4">
+          <h2 className="text-3xl md:text-5xl font-extrabold text-gray-200 mt-4">
             Why Choose Us?
           </h2>
 
-          <p className="text-gray-500 mt-4 max-w-2xl mx-auto">
+          <p className="text-gray-400 mt-10 max-w-2xl mx-auto">
             Everything you need for a smooth and convenient car rental
             experience.
           </p>
@@ -69,17 +69,17 @@ const WhyChooseUs = () => {
           {features.map((feature, index) => (
             <div
               key={index}
-              className="why-choose-card group p-8 rounded-3xl border border-gray-100 hover:border-green-200 hover:shadow-xl transition-all duration-300"
+              className="why-choose-card group p-8 rounded-3xl border border-green-600 hover:border-green-200 hover:shadow-xl transition-all duration-300"
             >
               <div className="why-choose-icon w-14 h-14 rounded-2xl bg-green-50 text-green-600 flex items-center justify-center text-2xl group-hover:bg-green-600 group-hover:text-white transition-all">
                 {feature.icon}
               </div>
 
-              <h3 className="text-xl font-bold text-gray-900 mt-6">
+              <h3 className="text-xl font-bold text-green-600 mt-6">
                 {feature.title}
               </h3>
 
-              <p className="text-gray-500 leading-7 mt-3">
+              <p className="text-gray-400 leading-7 mt-3">
                 {feature.description}
               </p>
             </div>

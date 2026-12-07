@@ -4,17 +4,19 @@ import Link from "next/link";
 import { useState } from "react";
 import CustomButton from "./CustomButton";
 import { FaCar, FaBars, FaXmark } from "react-icons/fa6";
+import { useRouter } from "next/navigation";
 
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
+  const router = useRouter();
 
   const closeMenu = () => setMenuOpen(false);
 
   const navLinks = [
     { name: "Home", href: "/" },
     { name: "Explore Cars", href: "/explore" },
-    { name: "About Us", href: "/#about" },
-    { name: "Contact", href: "/#contact" },
+    { name: "About Us", href: "/about" },
+    { name: "Contact", href: "/contact" },
   ];
 
   return (
@@ -54,16 +56,12 @@ const Navbar = () => {
 
         {/* Desktop Authentication */}
         <div className="hidden lg:flex items-center gap-3">
-          <CustomButton
-            title="Sign In"
-            containerStyles="text-gray-200 font-semibold px-5 py-3 hover:text-primary-blue transition-colors cursor-pointer"
-          />
-
-          <CustomButton
-            title="Sign Up"
-            containerStyles="text-gray-300 font-semibold px-7 py-3  hover:text-primary-blue transition-all cursor-pointer"
-          />
-        </div>
+  <CustomButton
+    title="Sign In"
+    containerStyles="text-gray-200 font-semibold px-5 py-3 hover:text-primary-blue transition-colors cursor-pointer"
+    handleClick={() => router.push("/signin")}
+  />
+</div>
 
         {/* Mobile Menu Button */}
         <button
@@ -108,13 +106,15 @@ const Navbar = () => {
               <CustomButton
                 title="Sign In"
                 containerStyles="text-gray-200 font-semibold py-3 hover:text-primary-blue transition-colors cursor-pointer"
+                handleClick={() => router.push("/signin")}
               />
             </div>
 
             <div onClick={closeMenu}>
               <CustomButton
-                title="Sign Up"
+                title="SignUp"
                 containerStyles="text-gray-300 font-semibold py-3  hover:bg-green-700 transition-all cursor-pointer"
+                handleClick={() => router.push("/signup")}
               />
             </div>
           </div>
